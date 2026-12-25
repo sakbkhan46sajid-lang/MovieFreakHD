@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060608" />
+  <meta name="description" content="Discover movies and TV shows on MovieFreakHD2." />
+  <title>MovieFreakHD2 — Movies & TV Shows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="navbar">
+    <a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-play"></i></span> MOVIE<span>FREAK</span><small>HD2</small></a>
+    <nav class="desktop-nav"><button class="nav-link active" data-view="home">Home</button><button class="nav-link" data-view="movie">Movies</button><button class="nav-link" data-view="tv">TV Shows</button><button class="nav-link" data-view="mylist">My List</button></nav>
+    <form class="search" id="search-form"><i class="fa-solid fa-magnifying-glass"></i><input id="search-input" placeholder="Search movies, shows..." autocomplete="off"><button type="submit">Search</button></form>
+  </header>
+  <main>
+    <section class="hero" id="hero"><div class="hero-shade"></div><div class="hero-copy"><span class="eyebrow"><i class="fa-solid fa-fire"></i> TRENDING NOW</span><h1 id="hero-title">Discover your next<br><em>favorite story.</em></h1><p id="hero-desc">Explore popular movies and series from around the world.</p><div class="hero-actions"><button class="primary-btn" id="hero-details"><i class="fa-solid fa-circle-info"></i> More Info</button><button class="ghost-btn" id="hero-play"><i class="fa-solid fa-play"></i> Watch Trailer</button></div></div><div class="hero-dots" id="hero-dots"></div></section>
+    <section class="quick-cats"><button class="chip active" data-category="trending">Trending</button><button class="chip" data-category="popular">Popular</button><button class="chip" data-category="top_rated">Top Rated</button><button class="chip" data-category="upcoming">Upcoming</button><button class="chip" data-category="bn">Bengali</button><button class="chip" data-category="hi">Hindi</button><button class="chip" data-category="ko">Korean</button></section>
+    <section class="content-section" id="results-section"><div class="section-head"><div><span class="section-kicker">EXPLORE CATALOG</span><h2 id="section-title">Trending <b>Today</b></h2></div><div class="filters"><select id="genre-filter"><option value="">All Genres</option></select><select id="year-filter"><option value="">Any Year</option></select><select id="rating-filter"><option value="">Any Rating</option><option value="7">7+ Rating</option><option value="8">8+ Rating</option><option value="9">9+ Rating</option></select></div></div><div class="movie-grid" id="movie-grid"><div class="loading">Loading movies...</div></div><button class="load-more" id="load-more">Load More <i class="fa-solid fa-arrow-down"></i></button></section>
+    <section class="content-section rows-section"><div class="section-head"><div><span class="section-kicker">HANDPICKED FOR YOU</span><h2>Popular <b>TV Shows</b></h2></div></div><div class="horizontal-row" id="tv-row"></div></section>
+    <section class="content-section rows-section"><div class="section-head"><div><span class="section-kicker">THE BEST OF CINEMA</span><h2>Top Rated <b>Movies</b></h2></div></div><div class="horizontal-row" id="top-row"></div></section>
+  </main>
+  <footer><a class="brand" href="#home">MOVIE<span>FREAK</span><small>HD2</small></a><p>Movie discovery powered by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</p></footer>
+  <nav class="bottom-nav"><button class="active" data-view="home"><i class="fa-solid fa-house"></i><span>Home</span></button><button data-view="movie"><i class="fa-solid fa-film"></i><span>Movies</span></button><button data-view="tv"><i class="fa-solid fa-tv"></i><span>TV Shows</span></button><button data-view="mylist"><i class="fa-solid fa-heart"></i><span>My List</span></button><button id="mobile-search"><i class="fa-solid fa-magnifying-glass"></i><span>Search</span></button></nav>
+  <div class="modal" id="modal"><button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button><div class="modal-content" id="modal-content"></div></div>
+  <div class="toast" id="toast"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
